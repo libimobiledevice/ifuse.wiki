@@ -19,9 +19,9 @@ In order to compile, you will need the a working set of GNU-tools (make, libtool
 
 The rest of this process should take only a few minutes.
 
-You'll need to install fuse4x.
+You'll need to install osxfuse (replaces fuse4x).
 
-	sudo port install fuse4x
+	sudo port install osxfuse
 
 Now you build all the dependencies:
 
